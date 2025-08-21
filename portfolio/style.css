@@ -1,0 +1,236 @@
+@font-face {
+    font-family: "Adwaita Mono NF";
+    font-style: normal;
+    font-weight: 400;
+    src: url("https://www.programmingfonts.org/fonts/resources/adwaita-mono/adwaita-mono.ttf")
+}
+
+html, body {
+    background-color: black;
+    font-family: "Adwaita Mono NF";
+    padding-bottom: 9em;
+}
+
+a {
+    color: #82b2ff;
+}
+
+#header {
+    display: flex;
+    position: absolute;
+    left: 1em;
+    top: 1em;
+    border-radius: 1em;
+    background-color: #fff3;
+    width: calc(100% - 2em);
+    height: 5em;
+}
+
+.headerlnk {
+    display: flex;
+    position: relative;
+    background-color: #fff1;
+    width: fit-content;
+    text-decoration: none;
+    top: 50%;
+    margin-left: 0.5em;
+    padding: 0.5em;
+    height: 3em;
+    border-radius: 1em;
+    transform: translateY(-50%);
+}
+
+.headerlnk.selected {
+    background-color: #fff2;
+}
+
+.headerlnk div {
+    display: flex;
+}
+
+.headerlnk div img {
+    filter: brightness(0) saturate(100%) invert(1);
+    height: 3em;
+}
+
+.headerlnk div p {
+    position: relative;
+    left: 1em;
+    margin-right: 2em;
+    color: #3389bd;
+}
+
+.headerlnk.selected div p {
+    color: #82b2ff;
+    text-decoration: underline;
+    text-decoration-color: #82b2ff;
+}
+
+#content {
+    color: #fff;
+    height: fit-content;
+    position: absolute;
+    background-color: #fff3;
+    left: 1em;
+    top: 7em;
+    padding: 1em;
+    width: calc(100% - 4em);
+    max-width: calc(100% - 4em);
+    border-radius: 1.5em;
+}
+
+code {
+    background-color: #0003;
+    padding: 2px;
+    border: 1px #0006 solid;
+    border-radius: 5px;
+}
+
+iframe {
+    border: 2px #fff3 solid;
+    border-radius: 2em;
+    box-shadow: 0px 0px 10px #000;
+}
+
+small {
+    color: #aaa;
+}
+
+smaller {
+    color: #888;
+    font-size: 70%
+}
+
+.key {
+    color: #82ffb2
+}
+
+small .key {
+    color: #3daa7d
+}
+
+smaller .key {
+    color: #1b885b
+}
+
+hr {
+    opacity: 0.5;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 1rem;
+  text-align: left;
+  background-color: #0003; /* dark background if you're using a dark theme */
+  border: 1px solid #444;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #0004;
+}
+
+th {
+  background-color: #1a1a1a;
+  font-weight: 600;
+  color: #fff;
+}
+
+tr:nth-child(even) td {
+  background-color: #181818;
+}
+
+td span.key {
+  color: #ffcc66; /* highlight key spans inside table cells */
+  font-weight: bold;
+}
+
+
+/* Pulled from PYTMG/repos page */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+#repopreview {
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+    position: relative;
+    background-color: #000;
+    border-radius: 2em;
+    border: 3px #fff5 solid;
+    box-shadow: 0px 0px 10px #000;
+    z-index: 100;
+    height: 540px;
+    width: 960px;
+    padding: 50px;
+}
+
+#repopreview a {
+    color: #3498db;
+}
+
+#repos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+#contentrepo {
+    padding: 20px;
+    border-radius: 20px;
+    background-color: #fff0;
+    border: 2px solid #fff4;
+    position: relative;
+    margin: 20px;
+    max-width: 90%;
+    width: max-content;
+    left: 48%; /* i know, stupidly abitrary, but it's the middle, apparently */
+    top: 46%; /* same here */
+    align-items: center;
+    text-align: center;
+    transform: translate(-50%, -50%);
+    backdrop-filter: blur(20px);
+    box-shadow: 0px 0px 100px #000;
+    font-size: 12px;
+}
+
+.repo {
+    border-radius: 10px;
+    border: 2px solid #fff7;
+    padding: 10px;
+    width: 200px;
+    margin: 10px;
+}
+.repo h2 {
+    margin: 0;
+    font-size: 1.5em;
+}
+.repo p {
+    margin: 5px 0;
+}
+
+#bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: 20px 20px;
+    background-image: linear-gradient(to right, #ccc2 2px, transparent 2px),
+                      linear-gradient(to bottom, #ccc2 2px, transparent 2px);
+    z-index: -1;
+    animation: scrollBackground 4s linear infinite;
+}
+
+@keyframes scrollBackground {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 40px 20px;
+    }
+}

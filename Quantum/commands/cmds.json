@@ -1,0 +1,351 @@
+[
+    {
+        "Name": "invite",
+        "Description": "Get the invite link for the bot",
+        "Aliases": [],
+        "Subcommands": [],
+        "Category": "Utility",
+        "Cog": "InviteCog",
+        "Params": []
+    },
+    {
+        "Name": "ping",
+        "Description": "Check the bot's latency.",
+        "Aliases": [],
+        "Subcommands": [],
+        "Category": "Utility",
+        "Cog": "PingCog",
+        "Params": []
+    },
+    {
+        "Name": "help",
+        "Description": "Get help with Quantum",
+        "Aliases": [],
+        "Subcommands": [],
+        "Category": "Utility",
+        "Cog": "HelpCog",
+        "Params": [
+            {
+                "Name": "command",
+                "Description": "Get information about a specific command",
+                "Type": "str",
+                "Default": "",
+                "Required": false
+            }
+        ]
+    },
+    {
+        "Name": "throwdice",
+        "Description": "Throw a dice!",
+        "Aliases": [],
+        "Subcommands": [],
+        "Category": "Fun",
+        "Cog": "throwdicecog",
+        "Params": []
+    },
+    {
+        "Name": "pfp",
+        "Description": "Get anyone's profile picture",
+        "Aliases": [],
+        "Subcommands": [],
+        "Category": "Utility",
+        "Cog": "pfpcog",
+        "Params": [
+            {
+                "Name": "member",
+                "Description": "Optional, which user you want to get the profile picture of",
+                "Type": "Member",
+                "Default": null,
+                "Required": false
+            }
+        ]
+    },
+    {
+        "Name": "kick",
+        "Description": "Kick a member",
+        "Aliases": [],
+        "Subcommands": [],
+        "Category": "Moderation",
+        "Cog": "moderationstuff",
+        "Params": [
+            {
+                "Name": "member",
+                "Description": "Member to kick",
+                "Type": "Member",
+                "Default": "REQUIRED PARAMETER",
+                "Required": true
+            },
+            {
+                "Name": "reason",
+                "Description": "Why they were kicked",
+                "Type": "str",
+                "Default": null,
+                "Required": false
+            }
+        ]
+    },
+    {
+        "Name": "hello",
+        "Description": "",
+        "Aliases": [],
+        "Subcommands": [],
+        "Category": "Testing",
+        "Cog": "TestCog",
+        "Params": []
+    },
+    {
+        "Name": "ban",
+        "Description": "Ban a member",
+        "Aliases": [
+            "banish"
+        ],
+        "Subcommands": [],
+        "Category": "Moderation",
+        "Cog": "moderationstuff",
+        "Params": [
+            {
+                "Name": "member",
+                "Description": "Member to ban",
+                "Type": "Member",
+                "Default": "REQUIRED PARAMETER",
+                "Required": true
+            },
+            {
+                "Name": "time",
+                "Description": "(Optional) How long to ban them (see \"q!help ban\" for formatting)",
+                "Type": "str",
+                "Default": "-1",
+                "Required": false
+            },
+            {
+                "Name": "reason",
+                "Description": "Why they were banned",
+                "Type": "str",
+                "Default": null,
+                "Required": false
+            }
+        ]
+    },
+    {
+        "Name": "icebreaker",
+        "Description": "Get a random icebreaker question",
+        "Aliases": [],
+        "Subcommands": [],
+        "Category": "Fun",
+        "Cog": "icebreakerCog",
+        "Params": []
+    },
+    {
+        "Name": "nuke",
+        "Description": "Delete all messages in a channel",
+        "Aliases": [],
+        "Subcommands": [],
+        "Category": "Moderation",
+        "Cog": "moderationstuff",
+        "Params": []
+    },
+    {
+        "Name": "flipcoin",
+        "Description": "Flip a coin, perchance",
+        "Aliases": [],
+        "Subcommands": [],
+        "Category": "Fun",
+        "Cog": "flipcoincog",
+        "Params": []
+    },
+    {
+        "Name": "warn",
+        "Description": "Warn someone",
+        "Aliases": [],
+        "Subcommands": [
+            {
+                "Name": "remove",
+                "Description": "Remove any or all warnings.",
+                "Aliases": [],
+                "Subcommands": [],
+                "Params": [
+                    {
+                        "Name": "member",
+                        "Description": "Member to manage warns for     ",
+                        "Type": "Member",
+                        "Default": "REQUIRED PARAMETER",
+                        "Required": true
+                    },
+                    {
+                        "Name": "warn_index",
+                        "Description": "The index, \"all\" or default. Defaults to -1 (last).",
+                        "Type": "str",
+                        "Default": "-1",
+                        "Required": false
+                    }
+                ]
+            },
+            {
+                "Name": "get",
+                "Description": "View warnings",
+                "Aliases": [],
+                "Subcommands": [],
+                "Params": [
+                    {
+                        "Name": "member",
+                        "Description": "Member to manage warns for",
+                        "Type": "Member",
+                        "Default": "REQUIRED PARAMETER",
+                        "Required": true
+                    }
+                ]
+            }
+        ],
+        "Category": "Moderation",
+        "Cog": "moderationstuff",
+        "Params": [
+            {
+                "Name": "member",
+                "Description": "Member to warn     ",
+                "Type": "Member",
+                "Default": "REQUIRED PARAMETER",
+                "Required": true
+            },
+            {
+                "Name": "warning",
+                "Description": "Why they were warned",
+                "Type": "str",
+                "Default": null,
+                "Required": false
+            }
+        ]
+    },
+    {
+        "Name": "unban",
+        "Description": "Unban a member",
+        "Aliases": [
+            "uban"
+        ],
+        "Subcommands": [],
+        "Category": "Moderation",
+        "Cog": "moderationstuff",
+        "Params": [
+            {
+                "Name": "user",
+                "Description": "Member to unban",
+                "Type": "User",
+                "Default": "REQUIRED PARAMETER",
+                "Required": true
+            },
+            {
+                "Name": "reason",
+                "Description": "Why they were unbanned",
+                "Type": "str",
+                "Default": null,
+                "Required": false
+            }
+        ]
+    },
+    {
+        "Name": "economy",
+        "Description": "Quantum Economy",
+        "Aliases": [
+            "econ",
+            "money"
+        ],
+        "Subcommands": [
+            {
+                "Name": "shop",
+                "Description": "See what items are in the shop",
+                "Aliases": [],
+                "Subcommands": [
+                    {
+                        "Name": "buy",
+                        "Description": "Buy any shop item",
+                        "Aliases": [
+                            "retrieve",
+                            "purchase"
+                        ],
+                        "Subcommands": [],
+                        "Params": [
+                            {
+                                "Name": "count",
+                                "Description": "How many to buy",
+                                "Type": "int",
+                                "Default": "REQUIRED PARAMETER",
+                                "Required": true
+                            },
+                            {
+                                "Name": "item",
+                                "Description": "The name of the item you want to buy (find in q!economy shop)",
+                                "Type": "str",
+                                "Default": "REQUIRED PARAMETER",
+                                "Required": true
+                            }
+                        ]
+                    },
+                    {
+                        "Name": "sell",
+                        "Description": "Sell any item you own",
+                        "Aliases": [],
+                        "Subcommands": [],
+                        "Params": [
+                            {
+                                "Name": "item",
+                                "Description": "The name of the item you want to sell",
+                                "Type": "str",
+                                "Default": "",
+                                "Required": false
+                            }
+                        ]
+                    }
+                ],
+                "Params": []
+            },
+            {
+                "Name": "give",
+                "Description": "Give money to people",
+                "Aliases": [],
+                "Subcommands": [],
+                "Params": [
+                    {
+                        "Name": "member",
+                        "Description": "The user you want to give money to     ",
+                        "Type": "User",
+                        "Default": "REQUIRED PARAMETER",
+                        "Required": true
+                    },
+                    {
+                        "Name": "amount",
+                        "Description": "The amount you want to give [int, \"all\", \"half\"]",
+                        "Type": "str",
+                        "Default": "REQUIRED PARAMETER",
+                        "Required": true
+                    }
+                ]
+            },
+            {
+                "Name": "profile",
+                "Description": "View your Economy profile",
+                "Aliases": [
+                    "me"
+                ],
+                "Subcommands": [],
+                "Params": [
+                    {
+                        "Name": "member",
+                        "Description": "Optionally view someone else's profile",
+                        "Type": "User",
+                        "Default": null,
+                        "Required": false
+                    }
+                ]
+            },
+            {
+                "Name": "work",
+                "Description": "Do some work for more cash",
+                "Aliases": [],
+                "Subcommands": [],
+                "Params": []
+            }
+        ],
+        "Category": "Fun",
+        "Cog": "EconomyCog",
+        "Params": []
+    }
+]
