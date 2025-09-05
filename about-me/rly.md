@@ -12,17 +12,17 @@ Check out my projects below! Currently, the project that I'm working on the most
 
 # Links:
 
-- GDTMG232
+- GDTMG232 (inactive account)
   - [YouTube Downloader](https://github.com/gdtmg232/youtube-downloader) - "*Download YouTube Videos without sketchy websites*"
 
   - [KeyboardSounds](https://github.com/gdtmg232/KeyboardSounds) - "*Lets you play any sound when pressing keys on your keyboard*"
 
     - [KeyboardSounds Site](https://gdtmg232.github.io/KeyboardSounds/)
 
-  - [Quantum Website](https://gdtmg232.github.io/Quantum) - "*My Discord Bot*"
+  - [Quantum Website](https://gdtmg232.github.io/Quantum) - "*My Discord Bot*" ([updated site](https://pytmg.github.io/Quantum))
 
 - pytmg
-  - [CLI Framework](https://github.com/pytmg/cli) - "*A neat CLI script in Python*"
+  - [CLI Framework](https://github.com/pytmg/cli) - "*A TUI framework written in Python.*"
   - [Websites](https://pytmg.github.io/sites)
   
 - GDTMGG
@@ -37,17 +37,17 @@ This did come from my old account (GDTMG232), which I've lost access to, unfortu
 So, yeah, thats about it from me, I'll see yous on.. some other website, idk.
 
 ```python
-# hell yeah
-from cli import CLI, Option
+# CLI-V3
+from cli import Menu, Option
 
-cli = CLI(title="the ujhhhh")
+menu = Menu(title="My Title")
 
-cli.addItem(Option.Default(
-    "hey",
-    "hey guys",
-    cli.print,
-    ("HEY GUYS")
+menu.addOption(Option.Callable(
+  name="Say hello!",
+  description="Says hello, world",
+  action=menu.print,
+  params=("hello, world",)
 ))
 
-cli.run()
+menu.run()
 ```

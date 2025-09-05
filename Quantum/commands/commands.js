@@ -57,3 +57,10 @@ fetch("cmds.json")
         CommandList.appendChild(CreateCommandData(command))
     })
 })
+.catch(e => {
+    const CommandList = document.querySelector("#cmdls")
+    const yes = document.createElement("p")
+    yes.textContent = "it blew up :("
+    CommandList.appendChild(yes)
+    console.error(e)
+})

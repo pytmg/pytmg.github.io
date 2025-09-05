@@ -10,7 +10,7 @@ function addHeaderLink(name, url, icon) {
     Header.appendChild(NewHeaderLink);
 }
 
-addHeaderLink("Portfolio", "http://127.0.0.1:5500/pytmg/pytmg.github.io/portfolio/index.html", "./address-book.svg")
+addHeaderLink("Portfolio", "https://pytmg.github.io/portfolio", "./address-book.svg")
 addHeaderLink("About Me", "https://pytmg.github.io/", "./user.svg")
 addHeaderLink("My Repos", "https://pytmg.github.io/repos", "./file.svg")
 
