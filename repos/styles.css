@@ -1,0 +1,56 @@
+:root {
+    interpolate-size: allow-keywords;
+}
+
+#header {
+    font-size: clamp(16px, 5vw, 48px);
+    text-align: center;
+    margin: 3rem 1rem 2rem;
+}
+
+#header img {
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    position: relative;
+    top: 0.2em;
+}
+
+a {
+    text-decoration: none;
+    color: #82b2ff;
+}
+
+#content {
+    font-size: 16px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto 3rem;
+    background-color: #0003;
+    text-align: center;
+    border-radius: 3em;
+    border: 1px solid #82ffb266;
+    padding: 2em;
+}
+
+#repos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.repo {
+    border: 1px solid #82ffb266;
+    margin: 1em;
+    border-radius: 1em;
+    width: 400px;
+    padding: 1em
+}
+.repo h2 {
+    margin: 0;
+    font-size: 1.5em;
+}
+.repo p {
+    margin: 5px 0;
+}
