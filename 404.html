@@ -17,7 +17,7 @@
             `https://api.github.com/repos/pytmg/${encodeURIComponent(repo)}`
         );
 
-        if (response.status === 404) {
+        if (response.status !== 404) {
             location.replace(`https://github.com/pytmg/${encodeURIComponent(repo)}`);
         }
     }
