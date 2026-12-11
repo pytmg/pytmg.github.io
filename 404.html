@@ -6,7 +6,7 @@
     <title>pytmg 404</title>
 </head>
 <body>
-    404 - Not Found
+    <span id="404txt">404 - Not Found</span>
     <noscript>If you tried to use a `repo/` url and got this page, enable JS.</noscript>
     <script>
     async function checkRepo() {
@@ -17,8 +17,16 @@
             `https://api.github.com/repos/pytmg/${encodeURIComponent(repo)}`
         );
 
-        if (response.status !== 404) {
+        if (response.status === 200) {
             location.replace(`https://github.com/pytmg/${encodeURIComponent(repo)}`);
+        } else if (response.status === 500) {
+            document.querySelector("#404txt").innerHTML += "<br>500 - Server Error | GitHub died try again in a sec"
+        } else if ((response.status % 500) < 100) { // can't wait to see how many people this'll piss off :trol:
+            document.querySelector("#404txt").innerHTML += "<br>5xx - uhhhh | GitHub sorta died, try again in a sec"
+        } else if (response.status === 403) {
+            document.querySelector("#404txt").innerHTML += "<br>403 - Access Forbidden | GitHub said no"
+        } else if (response.status === 429) {
+            document.querySelector("#404txt").innerHTML += "<br>429 - Too Many Requests | try again later (github has no time for u)"
         }
     }
     checkRepo().catch(console.error);
