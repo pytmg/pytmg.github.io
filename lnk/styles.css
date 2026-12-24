@@ -107,3 +107,8 @@ summary {
     background-color: #00491c;
     color: #82ffb2;
 }
+
+small {
+    font-size: 70%;
+    color: #fff6;
+}
